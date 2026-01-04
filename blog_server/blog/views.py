@@ -17,9 +17,33 @@ class createBlog(APIView):
         
         return Response({"message": "Blog added"})
     
+
+class showWrappedBlogs(APIView):
+    def get(self, request):
+        blogs = Blog.objects.all()
+        
+        return Response({
+            "blogs":[
+                {
+                    "title": b.title,
+                    "description": b.description[:20]+ '....'
+                }
+                for b in blogs
+            ]
+        })
+
+    
 class showBlogs(APIView):
     def get(self, request):
-        blogs = Blog.objects.get_queryset()
+        blogs = Blog.objects.all()
         
-        print(blogs)
-        return Response({"message": "Nothing"})
+        return Response({
+            "blogs":[
+                {
+                    "title": b.title,
+                    "description": b.description,
+                    "summary": b.summary
+                }
+                for b in blogs
+            ]
+        })
