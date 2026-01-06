@@ -31,7 +31,7 @@ const CreateBlog = () => {
                 <textarea name="summary" id="summary" class="input" placeholder='Summary...' onChange={(e) => {setSummary(e.target.value)}}></textarea>
             </div>
             <div className="button">
-                <button type="submit" onClick={sendData}>Submit</button>
+                <button type="submit"  className='submit' onClick={sendData}>Submit</button>
             </div>
         </div>
     </div>

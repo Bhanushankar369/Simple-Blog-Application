@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react'
 import axios from 'axios'
 
+import '../styles/showWrappedBlog.css'
+
 const ShowWrappedBlogs = () => {
 
     const [blogs, setBlogs] = useState([])
@@ -24,8 +26,15 @@ const ShowWrappedBlogs = () => {
       ) : (
         blogs.map((blog, index) => (
           <div key={index} className="blog-card">
-            <h2>{blog.title}</h2>
-            <p>{blog.description}</p>
+            <div className="items">
+              <h2>{blog.title}</h2>
+              <p>{blog.description}</p>
+            </div>
+            <div className="buttons">
+              <button className='patch' onClick={handlePatch}>Patch</button>
+              <button className='delete'>Delete</button>
+            </div>
+
           </div>
         ))
       )}

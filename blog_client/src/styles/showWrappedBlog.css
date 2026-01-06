@@ -1,0 +1,53 @@
+.blogs{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+}
+
+.blog-card{
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.buttons{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    float: right;
+}
+
+.patch{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(8, 100, 30);
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.delete{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(166, 21, 21);
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.patch:hover{
+    background-color: rgb(27, 200, 108);
+    padding: 12px 22px;
+    font-size: 14px;
+}
+
+.delete:hover{
+    background-color: rgb(244, 55, 61);
+    padding: 12px 22px;
+    font-size: 14px;
+}

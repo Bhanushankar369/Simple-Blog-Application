@@ -11,6 +11,7 @@ const App = () => {
       <h1 className='heading'>Blog Application</h1>
       <CreateBlog/>
       <div className="blogsFlow">
+        <h3 className="blogs">Published Blogs</h3>
         <ShowWrappedBlogs/>
       </div>
     </div>
