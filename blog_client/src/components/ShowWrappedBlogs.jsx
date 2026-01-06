@@ -7,17 +7,17 @@ const ShowWrappedBlogs = () => {
 
     const [blogs, setBlogs] = useState([])
 
-    useEffect(() => {
-        axios.get("http://127.0.0.1:8000/showWrappedBlogs/")
-            .then(response => {
-                setBlogs(response.data.blogs);
-            })
-            .catch(error => {
-                console.error("API Error:", error)
-            });
-    }, []);
+    // useEffect(() => {
+    //     axios.get("http://127.0.0.1:8000/showWrappedBlogs/")
+    //         .then(response => {
+    //             setBlogs(response.data.blogs);
+    //         })
+    //         .catch(error => {
+    //             console.error("API Error:", error)
+    //         });
+    // }, []);
 
-    console.log(blogs);
+    // console.log(blogs);
 
   return (
     <div className="blogs">
